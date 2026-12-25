@@ -38,12 +38,12 @@
                     <li class="flex items-start gap-3">
                         <x-lucide-icon name="phone" width="16" class="text-[#D4AF5A] mt-0.5" />
                         <div>
-                            <a href="tel:0931874889" class="text-white/80 hover:text-white transition-colors">+380 93 187 48 89</a>
+                            <a href="tel:+380932513193" class="text-white/80 hover:text-white transition-colors">+380 93 251 31 93</a>
                         </div>
                     </li>
                     <li class="flex items-start gap-3">
                         <x-lucide-icon name="mail" width="16" class="text-[#D4AF5A] mt-0.5" />
-                        <a href="mailto:shershah169@gmail.com" class="text-white/80 hover:text-white transition-colors">shershah169@gmail.com</a>
+                        <a href="mailto:shahsabur2016@gmail.com" class="text-white/80 hover:text-white transition-colors">shahsabur2016@gmail.com</a>
                     </li>
                     <li class="flex items-start gap-3">
                         <x-lucide-icon name="map-pin" width="16" class="text-[#D4AF5A] mt-0.5" />

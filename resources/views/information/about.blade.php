@@ -107,14 +107,14 @@
                                             <i class="fas fa-envelope text-[#D4AF5A]"></i>
                                         </span>
                                         <h4 class="font-bold text-[#0B1F3B] mb-1">Email</h4>
-                                        <a href="mailto:shershah169@gmail.com" class="text-gray-600 hover:text-[#D4AF5A] transition-colors">shershah169@gmail.com</a>
+                                        <a href="mailto:shahsabur2016@gmail.com" class="text-gray-600 hover:text-[#D4AF5A] transition-colors">shahsabur2016@gmail.com</a>
                                     </div>
                                     <div>
                                         <span class="w-12 h-12 bg-[#0B1F3B] flex items-center justify-center mx-auto mb-3">
                                             <i class="fas fa-phone text-[#D4AF5A]"></i>
                                         </span>
                                         <h4 class="font-bold text-[#0B1F3B] mb-1">Телефон</h4>
-                                        <a href="tel:0931874889" class="text-gray-600 hover:text-[#D4AF5A] transition-colors block">+380 93 187 48 89</a>
+                                        <a href="tel:+380932513193" class="text-gray-600 hover:text-[#D4AF5A] transition-colors block">+380 93 251 31 93</a>
                                     </div>
                                     <div>
                                         <span class="w-12 h-12 bg-[#0B1F3B] flex items-center justify-center mx-auto mb-3">

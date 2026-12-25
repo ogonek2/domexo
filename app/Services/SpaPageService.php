@@ -231,10 +231,11 @@ class SpaPageService
 
     public function productMeta(Product $product): array
     {
+        $cleanDescription = sanitize_product_description($product->description);
         return [
             'title' => $product->name . ' — DOMEXO',
-            'description' => $product->description
-                ? strip_tags(mb_substr($product->description, 0, 160))
+            'description' => $cleanDescription
+                ? strip_tags(mb_substr($cleanDescription, 0, 160))
                 : $product->name,
         ];
     }
@@ -307,7 +308,7 @@ class SpaPageService
                 'min_order_quantity' => $product->min_order_quantity,
                 'condition_item' => $product->condition_item,
                 'condition_label' => $conditionLabel,
-                'description' => $product->description,
+                'description' => sanitize_product_description($product->description),
                 'price' => $product->price,
                 'discount' => $product->discount,
                 'finalPrice' => $finalPrice,
