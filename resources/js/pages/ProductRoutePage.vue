@@ -116,7 +116,7 @@
 
                     <div class="product-page__section" :class="{ 'product-page__section--full': !characteristics.length }">
                         <h2 class="product-page__section-title">Опис</h2>
-                        <div v-if="product.description" class="product-page__description prose max-w-none" v-html="product.description"></div>
+                        <div v-if="sanitizedDescription" class="product-page__description prose max-w-none" v-html="sanitizedDescription"></div>
                         <p v-else class="text-[#64748b]">Опис товару відсутній.</p>
 
                         <div v-if="product.complectation" class="product-page__complectation">
@@ -164,6 +164,39 @@ import ProductBuyBox from '../components/ProductBuyBox.vue';
 import ProductList from '../components/ProductList.vue';
 import { getMinOrderTotal, getCurrencyLabel } from '../utils/shopSettings.js';
 import { hasSellablePrice, PRICE_ON_REQUEST_LABEL } from '../utils/cart.js';
+
+/**
+ * Sanitize product description by removing literal escaped control sequences.
+ * Handles literal two-character sequences like "\n", "\r", "\t" (backslash + letter)
+ * which may be pasted by clients and render visibly on the product page.
+ */
+function sanitizeDescription(description) {
+    if (!description) return '';
+
+    let cleaned = description;
+
+    // Remove literal escape sequences: \r\n, \n, \r, \t (literal backslash + letter)
+    cleaned = cleaned.replace(/\\r\\n/g, ' ');
+    cleaned = cleaned.replace(/\\n/g, ' ');
+    cleaned = cleaned.replace(/\\r/g, ' ');
+    cleaned = cleaned.replace(/\\t/g, ' ');
+
+    // Clean up multiple spaces left behind (but keep single spaces)
+    cleaned = cleaned.replace(/\s{2,}/g, ' ');
+
+    // Remove any spaces between closing and opening HTML tags
+    cleaned = cleaned.replace(/>\s+</g, '><');
+
+    // Clean up empty paragraph tags and tags with only whitespace
+    cleaned = cleaned.replace(/<p>\s*<\/p>/g, '');
+    cleaned = cleaned.replace(/<br\s*\/?>\s*<br\s*\/?>/g, '<br>');
+
+    // Normalize spaces around tags
+    cleaned = cleaned.replace(/\s+>/g, '>');
+    cleaned = cleaned.replace(/<\s+/g, '<');
+
+    return cleaned.trim();
+}
 
 export default {
     name: 'ProductRoutePage',
@@ -213,8 +246,11 @@ export default {
             return rows;
         });
 
+        const sanitizedDescription = computed(() => sanitizeDescription(product.value?.description || ''));
+
         return {
             product,
+            sanitizedDescription,
             facts,
             hasPrice,
             priceOnRequestLabel: PRICE_ON_REQUEST_LABEL,

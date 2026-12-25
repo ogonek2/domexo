@@ -317,3 +317,49 @@ if (! function_exists('shop_min_order_total')) {
         return \App\Services\ShopSettings::minOrderTotal();
     }
 }
+
+if (! function_exists('sanitize_product_description')) {
+    /**
+     * Sanitize product description by removing literal escaped control sequences.
+     *
+     * Clients paste descriptions with literal two-character sequences like "\n", "\r", "\t"
+     * (backslash followed by n/r/t) which render visibly on the product page. This function
+     * removes such sequences and cleans up resulting extra whitespace, while preserving
+     * valid HTML tags and Cyrillic text.
+     *
+     * @param string|null $description
+     * @return string
+     */
+    function sanitize_product_description(?string $description): string
+    {
+        if ($description === null || $description === '') {
+            return '';
+        }
+
+        $cleaned = $description;
+
+        // Remove literal escape sequences: \r\n, \n, \r, \t (literal backslash + letter)
+        // These are literal two-character sequences, not actual control characters
+        $cleaned = preg_replace('/\\\\r\\\\n/', ' ', $cleaned);  // \r\n -> space
+        $cleaned = preg_replace('/\\\\n/', ' ', $cleaned);       // \n -> space
+        $cleaned = preg_replace('/\\\\r/', ' ', $cleaned);       // \r -> space
+        $cleaned = preg_replace('/\\\\t/', ' ', $cleaned);       // \t -> space
+
+        // Clean up multiple spaces left behind (but keep single spaces)
+        $cleaned = preg_replace('/\s{2,}/', ' ', $cleaned);
+
+        // Remove any spaces between closing and opening HTML tags
+        $cleaned = preg_replace('/>\s+</', '><', $cleaned);
+
+        // Clean up empty paragraph tags and tags with only whitespace
+        $cleaned = preg_replace('/<p>\s*<\/p>/', '', $cleaned);
+        $cleaned = preg_replace('/<br\s*\/?>\s*<br\s*\/?>/', '<br>', $cleaned);
+
+        // Normalize spaces around tags
+        $cleaned = preg_replace('/\s+>/', '>', $cleaned);
+        $cleaned = preg_replace('/<\s+/', '<', $cleaned);
+
+        // Trim leading/trailing whitespace
+        return trim($cleaned);
+    }
+}

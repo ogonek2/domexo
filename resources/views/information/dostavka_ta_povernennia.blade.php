@@ -99,7 +99,7 @@
                                 </p>
                                 <p class="text-base leading-relaxed">
                                     Щоб обміняти товар або оформити повернення, напишіть нам у Viber або Telegram
-                                    <a href="tel:+380931874889" class="text-[#0B1F3B] font-semibold hover:text-[#D4AF5A] transition-colors">+380 93 187 48 89</a>
+                                    <a href="tel:+380932513193" class="text-[#0B1F3B] font-semibold hover:text-[#D4AF5A] transition-colors">+380 93 251 31 93</a>
                                     з описом проблеми. Вашу заявку буде опрацьовано протягом одного робочого дня.
                                 </p>
                             </section>
@@ -108,8 +108,8 @@
                                 <h3 class="font-heading text-xl font-bold text-white mb-3">Потрібна допомога?</h3>
                                 <p class="text-white/70 mb-6 text-sm">Питання щодо доставки або повернення — звертайтеся до менеджерів</p>
                                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                                    <a href="tel:+380931874889" class="btn-domiko-primary px-6 py-3 inline-flex items-center justify-center gap-2">
-                                        <i class="fab fa-telegram-plane"></i> +380 93 187 48 89
+                                    <a href="tel:+380932513193" class="btn-domiko-primary px-6 py-3 inline-flex items-center justify-center gap-2">
+                                        <i class="fab fa-telegram-plane"></i> +380 93 251 31 93
                                     </a>
                                     <a href="{{ route('garantiya') }}" class="border border-[#D4AF5A] text-[#D4AF5A] hover:bg-[#D4AF5A] hover:text-[#0B1F3B] px-6 py-3 inline-flex items-center justify-center gap-2 transition-colors font-heading font-semibold">
                                         <i class="fas fa-shield-alt"></i> Умови гарантії

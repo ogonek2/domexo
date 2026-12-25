@@ -43,7 +43,7 @@
                                         <i class="fas fa-phone text-[#D4AF5A] text-xl"></i>
                                     </span>
                                     <h3 class="font-heading text-lg font-bold text-[#0B1F3B] mb-3">Телефон</h3>
-                                    <a href="tel:0931874889" class="text-[#0B1F3B] hover:text-[#D4AF5A] transition-colors text-lg font-semibold block mb-2">+380 93 187 48 89</a>
+                                    <a href="tel:+380932513193" class="text-[#0B1F3B] hover:text-[#D4AF5A] transition-colors text-lg font-semibold block mb-2">+380 93 251 31 93</a>
                                 </div>
 
                                 <div class="border border-gray-100 bg-[#F5F6FB] p-6 text-center">
@@ -61,7 +61,7 @@
                                         <i class="fas fa-envelope text-[#D4AF5A] text-xl"></i>
                                     </span>
                                     <h3 class="font-heading text-lg font-bold text-[#0B1F3B] mb-3">Пошта</h3>
-                                    <a href="mailto:shershah169@gmail.com" class="text-[#0B1F3B] hover:text-[#D4AF5A] transition-colors font-semibold">shershah169@gmail.com</a>
+                                    <a href="mailto:shahsabur2016@gmail.com" class="text-[#0B1F3B] hover:text-[#D4AF5A] transition-colors font-semibold">shahsabur2016@gmail.com</a>
                                 </div>
                             </div>
 

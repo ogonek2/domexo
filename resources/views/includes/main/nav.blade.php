@@ -52,12 +52,12 @@
             </div>
 
             <div class="site-header__actions">
-                <a href="tel:0931874889" class="site-header__phone">
+                <a href="tel:+380932513193" class="site-header__phone">
                     <span class="site-header__phone-icon">
                         <x-lucide-icon name="phone" width="20" />
                     </span>
                     <span class="site-header__phone-body">
-                        <span class="site-header__phone-number">+380 93 187 48 89</span>
+                        <span class="site-header__phone-number">+380 93 251 31 93</span>
                         <span class="site-header__phone-label">Зателефонуйте нам</span>
                     </span>
                 </a>
@@ -153,10 +153,10 @@
     </nav>
 
     <div class="mobile-menu__footer">
-        <a href="tel:0931874889" class="mobile-menu__phone">
+        <a href="tel:+380932513193" class="mobile-menu__phone">
             <span class="mobile-menu__phone-icon"><x-lucide-icon name="phone" width="20" /></span>
             <span class="mobile-menu__phone-body">
-                <span class="mobile-menu__phone-number">+380 93 187 48 89</span>
+                <span class="mobile-menu__phone-number">+380 93 251 31 93</span>
                 <span class="mobile-menu__phone-label">Зателефонуйте нам</span>
             </span>
         </a>

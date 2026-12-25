@@ -143,8 +143,8 @@
                                 </h2>
                                 <p class="mb-3">Якщо у вас виникли питання щодо Політики конфіденційності, звертайтесь:</p>
                                 <ul class="space-y-1.5 ml-2">
-                                    <li><strong>Email:</strong> shershah169@gmail.com</li>
-                                    <li><strong>Телефон:</strong> +380 93 187 48 89</li>
+                                    <li><strong>Email:</strong> shahsabur2016@gmail.com</li>
+                                    <li><strong>Телефон:</strong> +380 93 251 31 93</li>
                                     <li><strong>Адреса:</strong> Одеса, Україна</li>
                                 </ul>
                             </section>
